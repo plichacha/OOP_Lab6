@@ -1,0 +1,22 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP_Lab6_Nesteruk", "OOP_Lab6_Nesteruk\OOP_Lab6_Nesteruk.csproj", "{A6B10006-0006-4006-8006-000000000006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP_Lab6_Nesteruk.Tests", "OOP_Lab6_Nesteruk.Tests\OOP_Lab6_Nesteruk.Tests.csproj", "{A6B10006-7E57-4006-8006-000000000006}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6B10006-0006-4006-8006-000000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6B10006-0006-4006-8006-000000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6B10006-0006-4006-8006-000000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6B10006-0006-4006-8006-000000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6B10006-7E57-4006-8006-000000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6B10006-7E57-4006-8006-000000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6B10006-7E57-4006-8006-000000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6B10006-7E57-4006-8006-000000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
